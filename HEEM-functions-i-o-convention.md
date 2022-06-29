@@ -4,7 +4,6 @@ This page has the purpose to set a common style and convention for the different
 - [ ] **utils**
 - [ ] **vqe**
 
-***
 
 Let's elaborate in detail on each one of the scrips and the main functions it must contain.
 # heem
